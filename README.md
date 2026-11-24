@@ -26,7 +26,16 @@ Downloads will be published as GitHub releases of this repository, together with
 - 320 channels; 2 Inception blocks followed by 9 attention layers with 8 heads each
 - Output heads: policy, value and two auxiliary heads
 
-Further details (training, data, search) will follow with a paper.
+## Training data
+
+The training data comes from several sources:
+
+- publicly available Stockfish evaluations (the publicly downloadable Lichess evaluation file), with quality filters
+- self-generated positions, evaluated with Stockfish 16
+- publicly available games (CCRL)
+- games and positions together with evaluations by the engine itself
+
+Further details (data proportions, filter criteria, training and search) will follow with a paper.
 
 ## AI assistance
 
@@ -37,6 +46,9 @@ and the responsibility for the engine lie with the author.
 
 - [NVIDIA TensorRT](https://developer.nvidia.com/tensorrt) for GPU inference (runtime DLLs redistributed under the NVIDIA license)
 - The general approach of a neural network with MCTS follows AlphaZero and Leela Chess Zero.
+- [Stockfish](https://stockfishchess.org/) for evaluations used in training data
+- [Lichess](https://database.lichess.org/) for the public evaluation database
+- [CCRL](https://computerchess.org.uk/ccrl/) for publicly available engine games
 
 ## Contact
 
