@@ -1,0 +1,24 @@
+gofficient911 V0.5  -  License
+==============================
+
+Copyright (c) 2026 Andreas Gotter, Aachen, Germany. All rights reserved.
+
+1. gofficient911 (the executable gofficient911_V0.5.exe including the embedded neural network)
+   is freeware. You may use it free of charge for private use, engine testing, rating lists,
+   online bots and tournaments.
+
+2. You may redistribute the complete, unmodified package (all files listed in SHA256SUMS.txt)
+   free of charge. You may not sell it or distribute modified versions.
+
+3. You may not reverse engineer, decompile or disassemble gofficient911_V0.5.exe, and you may
+   not extract the embedded neural network or use it in other programs, except to the extent
+   expressly permitted by applicable law.
+
+4. The package contains NVIDIA TensorRT runtime libraries (see NOTICE.txt). They are licensed
+   by NVIDIA Corporation and may only be used as part of gofficient911. You may not distribute
+   them separately, modify them, or reverse engineer, decompile or disassemble them. Any
+   redistribution of the package must be on terms at least as restrictive as this section.
+
+5. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO
+   EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+   USE OF THE SOFTWARE. Not for use in safety-critical applications.
