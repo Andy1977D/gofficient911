@@ -1,7 +1,7 @@
-gofficient911 V0.5  -  Third-Party Components
+gofficient911 V0.6  -  Third-Party Components
 =============================================
 
-1. chess-library 0.9.4 (compiled into gofficient911_V0.5.exe)
+1. chess-library 0.9.4 (compiled into gofficient911_V0.6.exe)
    https://github.com/Disservin/chess-library
    MIT License
 
@@ -32,11 +32,22 @@ gofficient911 V0.5  -  Third-Party Components
    (https://docs.nvidia.com/deeplearning/tensorrt/latest/reference/sla.html).
    Distributed in binary form only, unmodified, solely as a component of gofficient911.
 
-3. NVIDIA CUDA Runtime 12.5 (statically linked into gofficient911_V0.5.exe via cudart_static)
+3. NVIDIA CUDA Runtime 12.5 (statically linked into gofficient911_V0.6.exe via cudart_static)
    Copyright (c) NVIDIA Corporation.
    Licensed under the NVIDIA CUDA Toolkit End User License Agreement
    (https://docs.nvidia.com/cuda/eula/).
 
-4. ONNX-TensorRT Parser (part of nvonnxparser_10.dll)
+4. Fathom (Syzygy tablebase probing, compiled into gofficient911_V0.6.exe)
+   https://github.com/jdart1/Fathom
+   MIT License
+
+   Copyright (c) 2013-2018 Ronald de Man
+   Copyright (c) 2015 basil00
+   Copyright (c) 2016-2025 by Jon Dart
+
+   The permission notice and warranty disclaimer of the MIT License printed in section 1
+   above apply to this component as well.
+
+5. ONNX-TensorRT Parser (part of nvonnxparser_10.dll)
    Apache License 2.0
    https://github.com/onnx/onnx-tensorrt

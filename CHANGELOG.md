@@ -2,6 +2,14 @@
 
 Public release history of **gofficient911** (Windows x64, NVIDIA TensorRT 10).
 
+## V0.6 – 2026-12-30
+- New network (same architecture and size, retrained).
+- Improved search and time management.
+- Syzygy tablebase support (UCI option `SyzygyPath`).
+- Optional search log (UCI option `MoveLog`).
+- Engine now exits with an error if the GPU cannot be initialised.
+- Various bug fixes.
+
 ## V0.5 – 2026-12-16 *(First Public Release)*
 - Upgraded embedded neural network (~12.8M parameters, 320 channels, 2 Inception blocks + 11 self-attention layers with 20 heads).
 - Added built-in NN transposition cache controlled via UCI option `Hash` (default `256 MB`, `0` = off).
