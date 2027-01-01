@@ -22,6 +22,13 @@ The neural network runs on an NVIDIA GPU via TensorRT 10; the search tree runs o
 
 Downloads are published under **[GitHub Releases](https://github.com/Andy1977D/gofficient911/releases)** together with `SHA256SUMS.txt`.
 
+## Name gofficient911
+The name gofficient911 is the outcome of a combination of some architectiral feautures of the network
+- In the inception part of the network, there is a 1x11 convolution
+- The initial network hat 9 attention layers, and 11 layers in total
+- Compared to Lc0s BT4 network, the inference speed is like a Porsche 911
+- The authors birthday also is 9/11.
+
 ## Highlights (V0.6)
 
 - **Self-contained Windows binary:** Neural network embedded in the `.exe` (no separate weights file, no Python, no CUDA toolkit or cuDNN installation required).
